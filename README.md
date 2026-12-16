@@ -1,6 +1,6 @@
 # Mini-Proyecto
 # Python + GCP + BQ
-
+# ELT Data path
 
 #Iniciaremos sesion en Cloud SSH
 
